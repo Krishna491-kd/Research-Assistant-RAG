@@ -1,0 +1,15 @@
+# ── Core RAG ──────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+PyMuPDF>=1.24.0                  # PDF parsing (fitz)
+faiss-cpu>=1.8.0                 # Vector similarity search
+sentence-transformers>=3.0.0     # HuggingFace embeddings (all-MiniLM-L6-v2)
+numpy>=1.26.0
+
+# ── Sparse / hybrid retrieval ─────────────────────────────────────────────
+rank_bm25>=0.2.2                 # BM25 keyword search
+
+# ── Ollama Python client ──────────────────────────────────────────────────
+ollama>=0.2.0                    # REST wrapper for local Ollama server
+
+# ── Utilities ────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0             # .env support
